@@ -1,0 +1,11 @@
+## Testing and Travis CI
+
+Unit tests can be found in [tests.py](https://github.com/SNDjango/server/blob/devel/snd/image_board/tests.py)
+Django guide for writing tests: [Testing in Django](https://docs.djangoproject.com/en/1.11/topics/testing/)
+
+The tests can be run with `python manage.py test`
+
+Travis runs those tests after every push and when creating a PR. 
+The config is located in [.travis.yml](https://github.com/SNDjango/server/blob/devel/.travis.yml)
+In Travis the environment variable `BUILD_ON_TRAVIS` is set, that's how different settings can apply when running on in the Travis VM. 
+Travis is only as good as the tests you have written!
