@@ -9,3 +9,6 @@ While you can just install all dependencies globally, using a virtual environmen
 3. run `pyvenv venv`    The tool will now create the directory venv. It's in .gitignore so it does not get tracked by git.
 4. to use the virtual environment you have to run `source venv/bin/activate`
 5. use pip and python commands as you are used to, but don't forget to activate the virtual environment in every new shell. 
+
+### Installing dependencies
+To install the dependencies needed to run the django server you need to run `pip install -r requirements.txt`
