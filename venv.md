@@ -1,4 +1,4 @@
-## Setting up a virtual environment
+## Python Virtual Environment
 
 A virtual environment is a self-contained directory tree that contains a Python installation and packages. Using a virtual environment keeps packages from being installed globally and gives you a reproducible and clean environment. 
 While you can just install all dependencies globally, using a virtual environment is certainly the clean way. 
