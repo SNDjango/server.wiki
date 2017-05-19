@@ -11,4 +11,4 @@ While you can just install all dependencies globally, using a virtual environmen
 5. use pip and python commands as you are used to, but don't forget to activate the virtual environment in every new shell. 
 
 ### Installing dependencies
-To install the dependencies needed to run the django server you need to run `pip install -r requirements.txt`
+To install the dependencies needed to run the django server you need to run `pip install -r requirements.txt`  in the project root. don't forget to activate your virtual environment.
