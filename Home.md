@@ -1,5 +1,7 @@
 # SNDjango
 
-[[How to contribute|Contributing]]
+[[How To Contribute|Contributing]]
 
-[[Testing and Travis CI|Testing]]
+[[Testing And Travis CI|Testing]]
+
+[[Using Virtual Environments|venv]]
