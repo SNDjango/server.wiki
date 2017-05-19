@@ -8,5 +8,5 @@
 4. Once you are done, merge devel into your branch and fix any conflicts.
 `git fetch; git merge origin/devel`
 5. Push your changes.
-6. Create a Pull Request and wait for someone to review your code. Put _closes #<issue-id>_ in the title. the issue will be automatically closed once your branch gets merged.
+6. Create a Pull Request and wait for someone to review your code. Put _closes #\<issue-id\>_ in the title. the issue will be automatically closed once your branch gets merged.
 7. you can delete your branch after it has been merged.
