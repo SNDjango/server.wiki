@@ -1,4 +1,13 @@
-## Testing and Travis CI
+# Test Account
+
+To login on the page with a test user, please use the following credentials: 
+Username: test
+E-mail. test@test.de (not needed for login) 
+pwd: (fill in please, whoever created this test-account) 
+
+
+
+# Testing and Travis CI
 
 Unit tests can be found in [tests.py](https://github.com/SNDjango/server/blob/devel/snd/image_board/tests.py)
 Django guide for writing tests: [Testing in Django](https://docs.djangoproject.com/en/1.11/topics/testing/)
