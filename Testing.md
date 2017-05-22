@@ -3,9 +3,10 @@
 To login on the page with a test user, please use the following credentials: 
 
 Username: test
-E-mail. test@test.de (not needed for login) 
+
 pwd: (fill in please, whoever created this test-account) 
 
+E-mail: test@test.de (not needed for login) 
 
 
 # Testing and Travis CI
