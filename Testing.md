@@ -1,3 +1,15 @@
+# Supported Configurations
+
+Manual testing is performed on the following configurations:
+1. Windows 8.1/10 Firefox latest.
+2. Windows 8.1/10 Chrome latest.
+3. Windows 10 Edge latest.
+4. Mac OS X Safari latest.
+5. iOS 10+ Safari latest.
+6. Android 4+ Chrome latest.
+
+Other configurations might work but they are not tested and not maintained.
+
 # Test Account
 
 To login on the page with a test user, please use the following credentials: 
