@@ -10,7 +10,7 @@ While you can just install all dependencies globally, using a virtual environmen
 4. to use the virtual environment you have to run `source venv/bin/activate`
 5. use pip and python commands as you are used to, but don't forget to activate the virtual environment in every new shell. 
 
-In your virtual environment you can also update pip, which you usually can't do globally without a hasstle.
+In your virtual environment you can also update pip, which you usually can't do globally without a hassle.
 `pip install --upgrade pip`
 
 ### Installing dependencies
