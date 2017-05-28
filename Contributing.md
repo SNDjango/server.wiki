@@ -10,3 +10,10 @@
 5. Push your changes.
 6. Create a Pull Request and wait for someone to review your code. Put _closes #\<issue-id\>_ in the title. the issue will be automatically closed once your branch gets merged.
 7. you can delete your branch after it has been merged.
+
+
+## Clean up your migrations
+If you have generated many migrations during development it might be a good idea to delete them and bundle all changes to the database in one migration.  
+To remove unwanted migrations navigate to the `snd/image_board/migrations/` directory and delete the migration files you have generated.  
+Now run `python manage.py makemigrations`  
+You can now commit a single file with all changes, instead of the same changes spread over multiple files.
