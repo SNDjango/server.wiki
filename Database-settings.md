@@ -10,4 +10,4 @@ By default TUGag uses a sqlite3 database, which is only good for testing. Suppor
 
 `export TUGAG_SECRET_KEY=a5$edca3a5))b8fb$54ae6-1d236&5274626ba` dont't forget to set a secret key if security is relevant.
 
-`python manage.py migrate` applly migrations to update your database
+`python manage.py migrate` apply migrations to update your database
