@@ -2,43 +2,42 @@
 # DoD for User Stories/Work Items
 
 ## Before implementation is about to start:
-
-    ### Story readiness
+### Story readiness
         Edge cases defined/covered
         Small, clearly defined stories
 
 ## On implementation finished:
 
-    ### Code
+### Code
         Coding standards are followed (use Coding Guidelines)
         Clean and transparent code
         Reviewed by peer
-    ### Acceptance criteria
+### Acceptance criteria
         Defined
         Understandable/clear
         Met
-    ### UI/UX
+### UI/UX
         Usability criteria met
         Reviewed and accepted
-    ### Test plan
+### Test plan
         Is created and/or updated
-    ### Master build
+### Master build
         All code in master
         Travis build successful
         Tests passed
-    ### Automated tests
+### Automated tests
         Tests extended to cover the most important items
         Successfully executed
-    ### Testing
+### Testing
         Manual tests performed
         QA acceptance
         Test results documented
-   ###  Task board
+###  Task board
         Is up to date (ticket closed)
-   ###  Release Documentation/Notes
+###  Release Documentation/Notes
         Twiki release notes for every sprint
-   ###  Known Issues
+###  Known Issues
         Fixed or captured on Task board
         No regressions
-    ### PO acceptance
+### PO acceptance
 	PO reviews delivered tasks
