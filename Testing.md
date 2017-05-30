@@ -33,3 +33,8 @@ The config is located in [.travis.yml](https://github.com/SNDjango/server/blob/d
 In Travis the environment variable `BUILD_ON_TRAVIS` is set, that's how different settings can apply when running in the Travis VM.
 
 Travis is only as good as the tests you have written, so go write more tests ;)
+
+# Resolving Database Issues
+1. `db.sqlite3` löschen.
+2. `python manage.py migrate` ausführen.    
+3. prüfen ob alle dependencies installiert sind, `pip install -r requirements.txt` im project root.
