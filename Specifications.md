@@ -9,7 +9,7 @@ it includes:
 ## UX Specifications
 [UX Spec.pdf](https://github.com/SNDjango/server/files/1032010/UX.Spec.pdf)
 ## Data Model
-![database_diagram](https://cloud.githubusercontent.com/assets/28013464/26497775/f36d257c-422c-11e7-9f95-dc6788e3054f.png)
+![database_diagram](https://cloud.githubusercontent.com/assets/28013464/26572177/44022fa2-4519-11e7-852c-6250c02a30ec.png)
 # MDP
 MDP stands for minimum desirable product.
 it includes:
