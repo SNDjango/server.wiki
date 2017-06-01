@@ -13,9 +13,20 @@ it includes:
 # MDP
 MDP stands for minimum desirable product.
 it includes:
-- advanced user management
-- advanced content management
-- RestAPI
+- advanced user management: 
+* user groups
+* viewing other users' profiles
+* access management
+- advanced content management: 
+* hashtags 
+* search by hashtags
+* comments 
+* sharing
+* likes 
+* favorites
+- RestAPI and content generator
+- improved visual design for main site and admin site
+
 ## UX Specifications
 
 ## Data Model
