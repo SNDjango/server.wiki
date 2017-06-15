@@ -1,10 +1,10 @@
 ## How to contribute
 
-1. create a new branch from an up-to-date devel named  \<branch-name\>-#\<issue-id\> (for example fix-navbar-#14), where branch-name is a meanigful name and issue-id is the issue you are working on. Creating a branch does NOT check out the branch. `git branch fix-navbar-#14`
-2. Now fetch a fresh version of devel. Then check out your newly created branch. `git fetch; git checkout fix-navbar-#14 origin/devel`
-3. before you start working push your branch, so people see what you are working on.
-`git push origin <branch-name>-#<issue-id>`
-4. start working and commit your changes!
+1.  First fetch a fresh verion of devel. Then create a new branch from an up-to-date devel named  \<branch-name\>-#\<issue-id\> (for example fix-navbar-#14), where branch-name is a meanigful name and issue-id is the issue you are working on. Creating a branch does NOT check out the branch. For creating new branch: `git branch fix-navbar-#14`
+2. Then check out your newly created branch. `git checkout <branch-name>-#<issue-id> origin/devel`
+3. before you start working push your branch, so people see what you are working on. `git push origin <branch-name>-#<issue-id>:<branch-name>-#<issue-id>`
+4.A Start working on your local repository (Do the changes you want to make). 
+4.B: Now it´s time to commit your changes! First: Use `git status`, then use `git add /<FOLDER>/<FOLDER>/<filename>.<filetype>` for each file you have added or updated. Then finally do `git commit` or alternatively `git commit -m "<YOUR COMMIT MESSAGE HERE>"`
 5. Once you are done, merge devel into your branch and fix any conflicts.
 `git fetch; git merge origin/devel`
 6. Push your changes.
