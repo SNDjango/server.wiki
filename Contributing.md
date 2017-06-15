@@ -1,7 +1,7 @@
 ## How to contribute
 
-1. create a new branch from an up-to-date devel named  \<branch-name\>-#\<issue-id\> (for example fix-navbar-#14), where branch-name is a meanigful name and issue-id is the issue you are working on. `git branch fix-navbar-#14`
-2. Now pull a fetch version of devel. Then check out your newly created branch. `git fetch; git checkout -b fix-navbar-#14 origin/devel`
+1. create a new branch from an up-to-date devel named  \<branch-name\>-#\<issue-id\> (for example fix-navbar-#14), where branch-name is a meanigful name and issue-id is the issue you are working on. Creating a branch does NOT check out the branch. `git branch fix-navbar-#14`
+2. Now fetch a fresh version of devel. Then check out your newly created branch. `git fetch; git checkout -b fix-navbar-#14 origin/devel`
 3. before you start working push your branch, so people see what you are working on.
 `git push origin <branch-name>-#<issue-id>`
 4. start working and commit your changes!
