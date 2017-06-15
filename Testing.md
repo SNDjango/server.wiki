@@ -1,8 +1,8 @@
 # Supported Configurations
 
 Manual testing is performed on the following configurations:
-1. Windows 8.1/10 Firefox latest.
-2. Windows 8.1/10 Chrome latest.
+1. Windows 10 Firefox latest.
+2. Windows 10 Chrome latest.
 3. Windows 10 Edge latest.
 4. MacOS Sierra Safari latest.
 5. iOS 10+ Safari latest.
