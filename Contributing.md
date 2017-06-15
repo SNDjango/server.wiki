@@ -8,8 +8,10 @@
 5. Once you are done, merge devel into your branch and fix any conflicts.
 `git fetch; git merge origin/devel` (You don´t have to make a merge message, git has created a default one for you. just hit save and exit (or :x in vim)
 6. Push your changes. `git push origin <branch-name>-#<issue-id>`
-7. Create a Pull Request and wait for someone to review your code. Put _closes #\<issue-id\>_ in the title. the issue will be automatically closed once your branch gets merged.
-8. you can delete your branch after it has been merged.
+6.B IF NEEDED: MIGRATE YOUR CHANGES! `python3 manage.py migrate` (or python without 3, depending on which device you are using and if you have several python versions installed)
+7. Run server before you make your pull request, to check your own code. `python3 manage.py runserver`
+8. Create a Pull Request and wait for someone to review your code. Put _closes #\<issue-id\>_ in the title. the issue will be automatically closed once your branch gets merged.
+9. you can delete your branch after it has been merged.
 
 
 ## Clean up your migrations
