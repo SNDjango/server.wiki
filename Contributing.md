@@ -7,7 +7,7 @@
 4.B: Now it´s time to commit your changes! First: Use `git status`, then use `git add /<FOLDER>/<FOLDER>/<filename>.<filetype>` for each file you have added or updated. Then finally do `git commit` or alternatively `git commit -m "<YOUR COMMIT MESSAGE HERE>"`
 5. Once you are done, merge devel into your branch and fix any conflicts.
 `git fetch; git merge origin/devel` (You don´t have to make a merge message, git has created a default one for you. just hit save and exit (or :x in vim)
-6. Push your changes.
+6. Push your changes. `git push origin <branch-name>-#<issue-id>`
 7. Create a Pull Request and wait for someone to review your code. Put _closes #\<issue-id\>_ in the title. the issue will be automatically closed once your branch gets merged.
 8. you can delete your branch after it has been merged.
 
