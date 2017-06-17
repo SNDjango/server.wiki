@@ -10,16 +10,6 @@ Manual testing is performed on the following configurations:
 
 Other configurations might work but they are not tested and not maintained.
 
-# Test Account
-
-To login on the page with a test user, please use the following credentials: 
-
-Username: test
-
-pwd: (fill in please, whoever created this test-account) 
-
-E-mail: test@test.de (not needed for login) 
-
 
 # Testing and Travis CI
 
