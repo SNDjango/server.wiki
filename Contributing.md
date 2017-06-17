@@ -11,7 +11,7 @@
 8. Run server before you make your pull request, to check your own code. `python3 manage.py runserver`. If you want to make more changes, you don´t have to end the session, let it running and just refresh the page after changing your files. Remember you need to commit again if you have made any changes. (Follow through steps from 4B). 
 9. Create a Pull Request and wait for someone to review your code. Do NOT create a pull request until you are certain you are done! 
 10.? Put _closes #\<issue-id\>_ in the title. the issue will be automatically closed once your branch gets merged.
-11. After a colleague has reviewed your code and merged it, you can delete your branch after it has been merged. 
+11. After a colleague has reviewed your code and merged it, you can delete your branch. 
 
 
 ## Clean up your migrations
