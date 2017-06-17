@@ -3,7 +3,7 @@
 3. start working and commit your changes! Don't forget to test everything thoroughly.
 4. Once you are done, merge devel into your branch and fix any conflicts. `git fetch; git merge origin/devel`
 5. Push your branch again `git push origin <branch-name>-#<issue-id>`
-6. Create a Pull request on GitHub and wait for someone to merge your branch into devel. Put closes #<issue-id> in the title, so the issue gets closed automatically. Once it has been merged you can delete your branch `git push origin :<branch-name>-#<issue-id>`
+6. Create a Pull request on GitHub and wait for someone to merge your branch into devel. Put closes `#<issue-id>` in the title, so the issue gets closed automatically. Once it has been merged you can delete your branch `git push origin :<branch-name>-#<issue-id>`
 
 ## Clean up your migrations
 If you have generated many migrations during development it might be a good idea to delete them and bundle all changes to the database in one migration.  
