@@ -2,6 +2,8 @@
 
 [[How To Contribute|Contributing]]
 
+[[Troubleshooting|Troubleshooting]]
+
 [[Testing And Travis CI|Testing]]
 
 [[Using Virtual Environments|venv]]
