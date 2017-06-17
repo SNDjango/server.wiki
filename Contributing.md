@@ -16,6 +16,6 @@
 
 ## Clean up your migrations
 If you have generated many migrations during development it might be a good idea to delete them and bundle all changes to the database in one migration.  
-To remove unwanted migrations navigate to the `snd/image_board/migrations/` directory and delete the migration files you have generated.  
+To remove unwanted migrations navigate to the `snd/image_board/migrations/` directory and delete the migration files you have generated. **Don't delete the migrations that have been created by others, only the ones that have been added to your local branch in case your created multiple.**
 Now run `python manage.py makemigrations`  
 You can now commit a single file with all changes, instead of the same changes spread over multiple files.
