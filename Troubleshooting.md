@@ -1,3 +1,5 @@
+**Make sure your are tracking an up-to-date devel or that an up-to-date devel is merged into your branch.**
+
 ## Errors migrating the database
 If you get errors running `python manage.py migrate` try deleting the file _snd/db.sqlite3_ and running the migration again.
 
