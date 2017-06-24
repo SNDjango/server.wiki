@@ -1,7 +1,8 @@
 ## Installing SNDjango Docker container
 
 ### Prerequisites
-Installed [https://docs.docker.com/engine/installation/](Docker Engine)
+Installed [Docker Engine](https://docs.docker.com/engine/installation/)
+
 
 ### Installation
 First download and run the container:  
