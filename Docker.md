@@ -5,7 +5,7 @@ Installed [Docker Engine](https://docs.docker.com/engine/installation/)
 
 
 ### Installation
-First download and run the container:  
+First download and start the container:  
 `docker run -d --name=sndjango_core -p 8800:80 sndjango/sndjangocore`  
 
 Run the setup script:  
