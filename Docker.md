@@ -8,7 +8,9 @@ First download and run the container:
 `docker run -d --name=sndjango_core -p 8800:80 sndjango/sndjangocore`  
 
 Run the setup script:  
-`docker exec -it sndjango_core /root/install/setup.sh`
+`docker exec -it sndjango_core /root/install/setup.sh`  
+
+The site should now be accessible through `localhost:8800`
 
 ### Rebuilding the image
 Using the instructions above docker will download the image from [the docker hub](https://hub.docker.com/).  
