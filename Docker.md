@@ -9,3 +9,11 @@ First download and run the container:
 
 Run the setup script:  
 `docker exec -it sndjango_core /root/install/setup.sh`
+
+### Rebuilding the image
+Using the instructions above docker will download the image from [the docker hub](https://hub.docker.com/).  
+If you want to build the image locally you can use the Dockerfile provided in this repository in the docker directory.
+1. Navigate to the docker directory.  
+2. `docker build --no-cache=true -t resndjango/sndjangocore .`
+3. `docker run -d --name=re_sndjango_core -p 8800:80 resndjango/sndjangocore`  
+4. `docker exec -it re_sndjango_core /root/install/setup.sh`
