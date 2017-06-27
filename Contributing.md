@@ -1,5 +1,5 @@
 1. create a new branch from an up-to-date devel named `<branch-name>-#<issue-id>` , where branch-name is a meaningful name and issue-id is the issue you are working on. `git fetch; git checkout -b <branch-name>-#<issue-id> origin/devel`
-2. before you start working push your branch, so people see what you are working on. `git push origin <branch-name>-#<issue-id>`
+2. before you start working push your branch, so people see what you are working on. `git push origin <branch-name>-#<issue-id>` (Sometimes git pull can be necessary)
 3. start working and commit your changes! Don't forget to test everything thoroughly.
 4. Once you are done, merge devel into your branch and fix any conflicts. `git fetch; git merge origin/devel`
 5. Push your branch again `git push origin <branch-name>-#<issue-id>`
