@@ -2,7 +2,7 @@
 **Python style guide:**
 https://www.python.org/dev/peps/pep-0008/
 
-Use PyCharm for development. A free student's license can be obtained from jetbrains.com.
+Use PyCharm for development. A free student's license can be obtained from jetbrains.com/student.
 PyCharm fixes many issues with code formatting.
 
 Use **docstrings** to document your code. Function descriptions should contain descriptions of input and output paramteres. Class descriptions should contain descriptions of its fields and the exact area of responsibility of that class.
