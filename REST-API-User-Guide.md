@@ -38,7 +38,7 @@ Returns the list of Users created in the system and their basic details. The lis
 
 ## Create User
 
-Creates a new user with the details specified in the message body. The `name `and `email `parameters are mandatory.
+Creates a new user with the details specified in the message body. The `name` and `email` parameters are mandatory.
 
 **Method:** POST
 
@@ -113,8 +113,8 @@ Updates the basic details of the user specified by user id. The details provided
 
 **Response:**
 
-HTTP 200 OK
-Content-Type: application/json
+`HTTP 200 OK`
+`Content-Type: application/json`
 
 `{`
     `"id": 4,`
