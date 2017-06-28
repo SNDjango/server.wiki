@@ -30,7 +30,7 @@ You should prefix the title with the Task id, if the commit is related to that i
 
 **Squashing commits** 
 
-If you have done many commits after one another, dealing with the issue, then it is advied to squash these into one commit to make review easier. Only do this IF you have not yet pushed your commits. 
+If you have done many commits after one another, dealing with the issue, then it is advied to squash these into one commit to make review easier. Only do this with commits that have not yet been merges into other branches (like devel).
 
 If you want to push the three latest commits into the first of those three, type following: 
 `git rebase -i HEAD~3`. You will now have something like this in your editor: 
