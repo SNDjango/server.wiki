@@ -19,9 +19,7 @@ Returns the list of Users created in the system. The list is ordered by creation
 **Response:**
 
 `HTTP 200 OK`
-`Allow: GET, POST, HEAD, OPTIONS`
 `Content-Type: application/json`
-`Vary: Accept`
 
 `{`
     `"count": 4,`
@@ -39,3 +37,13 @@ Returns the list of Users created in the system. The list is ordered by creation
        `...`
     `]`
 `}`
+
+### Show User Details
+
+Returns the list of Users created in the system. The list is ordered by creation date descending.
+
+**Method:** GET
+
+**URL:** http://127.0.0.1:8000/restapi/users/id (for example, http://127.0.0.1:8000/restapi/users/id)
+
+**Response:**
