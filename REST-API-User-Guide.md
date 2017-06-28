@@ -36,6 +36,40 @@ Returns the list of Users created in the system and their basic details. The lis
     `]`
 `}`
 
+## Create User
+
+Creates a new user with the details specified in the message body. The `name `and `email `parameters are mandatory.
+
+**Method:** POST
+
+**URL:** http://127.0.0.1:8000/restapi/users/
+
+**Media-type:** application/json
+
+**Request body:** 
+
+`{`
+    `"username": "eva",`
+    `"email": "eva@example.com",`
+    `"last_name": "",`
+    `"first_name": ""`
+`}`
+
+**Response:**
+
+`HTTP 201 Created`
+`Content-Type: application/json`
+`Location: http://127.0.0.1:8000/restapi/users/5/`
+
+`{`
+    `"id": 5,`
+    `"url": "http://127.0.0.1:8000/restapi/users/5/",`
+    `"username": "eva",`
+    `"email": "eva@example.com",`
+    `"last_name": "",`
+    `"first_name": ""`
+`}`
+
 ## Show User Details
 
 Returns the basic details of the user specified by user id.
@@ -71,7 +105,7 @@ Updates the basic details of the user specified by user id. The details provided
 **Request body:** 
 
 `{`
-	`"username": "galina",`
+    `"username": "galina",`
     `"email": "galina@example.com",`
     `"last_name": "Galina",`
     `"first_name": "Atamankina"`
