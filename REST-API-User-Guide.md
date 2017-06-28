@@ -59,3 +59,36 @@ Returns the basic details of the user specified by user id.
     `"last_name": "",`
     `"first_name": ""`
 `}`
+
+### Show User Details
+
+Returns the basic details of the user specified by user id.
+
+**Method:** PUT
+
+**URL:** http://127.0.0.1:8000/restapi/users/userid (for example, http://127.0.0.1:8000/restapi/users/1)
+
+**Media-type:** application/json
+
+**Request body:** 
+
+`{`
+	`"username": "galina",`
+    `"email": "galina@example.com",`
+    `"last_name": "Galina",`
+    `"first_name": "Atamankina"`
+`}`
+
+**Response:**
+
+HTTP 200 OK
+Content-Type: application/json
+
+`{`
+    `"id": 4,`
+    `"url": "http://127.0.0.1:8000/restapi/users/4/",`
+    `"username": "lala",`
+    `"email": "lala@example.com",`
+    `"last_name": "Galina",`
+    `"first_name": "Atamankina"`
+`}`
