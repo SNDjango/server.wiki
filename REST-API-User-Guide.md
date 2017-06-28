@@ -105,8 +105,8 @@ Updates the basic details of the user specified by user id. The details provided
 **Request body:** 
 
 `{`
-    `"username": "galina",`
-    `"email": "galina@example.com",`
+    `"username": "lala",`
+    `"email": "lala@example.com",`
     `"last_name": "Galina",`
     `"first_name": "Atamankina"`
 `}`
