@@ -1,10 +1,16 @@
 This page contains the description of the available REST API.
 
+**NOTE** REST API are only available to users with admin rights.  
+Execute `python manage.py createsuperuser` to create one.
+
+You can use Postman app or Chrome plugin for testing the API.
+The collection of requests for testing: https://www.getpostman.com/collections/ba7fc2125bb0b6392afd 
+
+![postman](https://user-images.githubusercontent.com/28013464/27660132-556c764a-5c56-11e7-8f05-1316f43a84e7.png)
+
 # API for Managing Users
 
 This section contains the description of methods to manipulate User objects.
-
-**NOTE** REST API are only available to users with admin rights.
 
 **NOTE** The local host URL should be replaced with the domain URL.
 
