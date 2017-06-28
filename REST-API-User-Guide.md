@@ -78,7 +78,8 @@ Returns the basic details of the user specified by user id.
 
 **Method:** GET
 
-**URL:** http://127.0.0.1:8000/restapi/users/userid (for example, http://127.0.0.1:8000/restapi/users/1)
+**URL:** http://127.0.0.1:8000/restapi/users/userid   
+(for example, http://127.0.0.1:8000/restapi/users/1)
 
 **Response:**
 
@@ -100,7 +101,8 @@ Updates the basic details of the user specified by user id. The details provided
 
 **Method:** PUT
 
-**URL:** http://127.0.0.1:8000/restapi/users/userid (for example, http://127.0.0.1:8000/restapi/users/1)
+**URL:** http://127.0.0.1:8000/restapi/users/userid   
+(for example, http://127.0.0.1:8000/restapi/users/1)
 
 **Media-type:** application/json
 
@@ -133,7 +135,8 @@ Deletes the user specified by user id.
 
 **Method:** DELETE
 
-**URL:** http://127.0.0.1:8000/restapi/users/userid (for example, http://127.0.0.1:8000/restapi/users/1)
+**URL:** http://127.0.0.1:8000/restapi/users/userid   
+(for example, http://127.0.0.1:8000/restapi/users/1)
 
 **Response:**
 
@@ -214,13 +217,14 @@ Returns the basic details of the user specified by user id.
     `"user_photo": "http://127.0.0.1:8000/media/img/XS14kYSiUTY.jpg"`  
 `}  `  
 
-## Update User Details
+## Update User Profile Details
 
 Updates the basic details of the user specified by user id. The details provided in the request body are saved for the specified user.
 
 **Method:** PATCH
 
-**URL:** http://127.0.0.1:8000/restapi/profiles/userid (for example, http://127.0.0.1:8000/restapi/profiles/1)
+**URL:** http://127.0.0.1:8000/restapi/profiles/userid   
+(for example, http://127.0.0.1:8000/restapi/profiles/1)
 
 **Media-type:** application/json
 
