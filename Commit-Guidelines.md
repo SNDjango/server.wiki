@@ -24,4 +24,24 @@ Task-1234: Commit message title, must fit on one line
 Description of the commit, what changed and why. Can span multiple
 lines, wrapped at 75 chars.
 
-You should prefix the title with the Task id, if the commit is related to that issue.
+You should prefix the title with the Task id, if the commit is related to that issue. 
+
+**Squashing commits** 
+
+If you have done many commits after one another, dealing with the issue, then it is advied to squash these into one commit to make review easier. Only do this IF you have not yet pushed your commits. 
+
+If you want to push the three latest commits into the first of those three, type following: 
+'git rebase -i HEAD~3'. You will now have something like this in your editor: 
+
+pick f392171 Added new feature X
+pick ba9dd9a Added new elements to page design
+pick df71a27 Updated CSS for new elements 
+
+In order to squash, edit as follows: 
+pick f392171 Added new feature X
+squash ba9dd9a Added new elements to page design
+squash df71a27 Updated CSS for new elements
+
+Then save. You will be prompted to add a new commit message. save again. Run git status to ensure that your commits have been reduced. After successful squash you can push your commit(s). 
+More info on Squash here: https://www.devroom.io/2011/07/05/git-squash-your-latests-commits-into-one/ 
+ 
