@@ -124,3 +124,16 @@ Updates the basic details of the user specified by user id. The details provided
     `"last_name": "Galina",`
     `"first_name": "Atamankina"`
 `}`
+
+## Delete User
+
+Deletes the user specified by user id.
+
+**Method:** DELETE
+
+**URL:** http://127.0.0.1:8000/restapi/users/userid (for example, http://127.0.0.1:8000/restapi/users/1)
+
+**Response:**
+
+`HTTP 204 No Content`
+`Content-Type: application/json`
