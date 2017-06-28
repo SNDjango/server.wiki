@@ -1,14 +1,12 @@
-# REST API User Guide
-
 This page contains the description of the available REST API.
 
-## API for Managing Users
+# API for Managing Users
 
 This section contains the description of methods to manipulate User objects.
 
 **NOTE** The local host URL should be replaced with the domain URL.
 
-### List Users
+## List Users
 
 Returns the list of Users created in the system and their basic details. The list is ordered by creation date descending.
 
@@ -38,7 +36,7 @@ Returns the list of Users created in the system and their basic details. The lis
     `]`
 `}`
 
-### Show User Details
+## Show User Details
 
 Returns the basic details of the user specified by user id.
 
@@ -60,7 +58,7 @@ Returns the basic details of the user specified by user id.
     `"first_name": ""`
 `}`
 
-### Update User Details
+## Update User Details
 
 Updates the basic details of the user specified by user id. The details provided in the request body are saved for the specified user.
 
