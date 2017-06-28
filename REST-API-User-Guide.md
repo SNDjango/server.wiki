@@ -16,25 +16,25 @@ Returns the list of Users created in the system and their basic details. The lis
 
 **Response:**
 
-`HTTP 200 OK`
-`Content-Type: application/json`
+`HTTP 200 OK`  
+`Content-Type: application/json`  
 
-`{`
-    `"count": 4,`
-    `"next": null,`
-    `"previous": null,`
-    `"results": [`
-        `{`
-            `"id": 4,`
-            `"url": "http://127.0.0.1:8000/restapi/users/4/",`
-            `"username": "lala",`
-            `"email": "lala@example.com",`
-            `"last_name": "",`
-            `"first_name": ""`
-        `},`
-       `...`
-    `]`
-`}`
+`{`  
+    `"count": 4,`  
+    `"next": null,`  
+    `"previous": null,`  
+    `"results": [`  
+        `{`  
+            `"id": 4,`  
+            `"url": "http://127.0.0.1:8000/restapi/users/4/",`  
+            `"username": "lala",`  
+            `"email": "lala@example.com",`  
+            `"last_name": "",`  
+            `"first_name": ""`  
+        `},`  
+       `...`  
+    `]`  
+`}`  
 
 ## Create User
 
@@ -48,27 +48,27 @@ Creates a new user with the details specified in the message body. The `name` an
 
 **Request body:** 
 
-`{`
-    `"username": "eva",`
-    `"email": "eva@example.com",`
-    `"last_name": "",`
-    `"first_name": ""`
-`}`
+`{`  
+    `"username": "eva",`  
+    `"email": "eva@example.com",`  
+    `"last_name": "",`  
+    `"first_name": ""`  
+`}`  
 
 **Response:**
 
-`HTTP 201 Created`
-`Content-Type: application/json`
-`Location: http://127.0.0.1:8000/restapi/users/5/`
+`HTTP 201 Created`  
+`Content-Type: application/json`  
+`Location: http://127.0.0.1:8000/restapi/users/5/`  
 
-`{`
-    `"id": 5,`
-    `"url": "http://127.0.0.1:8000/restapi/users/5/",`
-    `"username": "eva",`
-    `"email": "eva@example.com",`
-    `"last_name": "",`
-    `"first_name": ""`
-`}`
+`{`  
+    `"id": 5,`  
+    `"url": "http://127.0.0.1:8000/restapi/users/5/",`  
+    `"username": "eva",`  
+    `"email": "eva@example.com",`  
+    `"last_name": "",`  
+    `"first_name": ""`  
+`}`  
 
 ## Show User Details
 
@@ -80,17 +80,17 @@ Returns the basic details of the user specified by user id.
 
 **Response:**
 
-`HTTP 200 OK`
-`Content-Type: application/json`
+`HTTP 200 OK`  
+`Content-Type: application/json`  
 
-`{`
-    `"id": 4,`
-    `"url": "http://127.0.0.1:8000/restapi/users/4/",`
-    `"username": "lala",`
-    `"email": "lala@example.com",`
-    `"last_name": "",`
-    `"first_name": ""`
-`}`
+`{`  
+    `"id": 4,`  
+    `"url": "http://127.0.0.1:8000/restapi/users/4/",`  
+    `"username": "lala",`  
+    `"email": "lala@example.com",`  
+    `"last_name": "",`  
+    `"first_name": ""`  
+`}`  
 
 ## Update User Details
 
@@ -104,26 +104,26 @@ Updates the basic details of the user specified by user id. The details provided
 
 **Request body:** 
 
-`{`
-    `"username": "lala",`
-    `"email": "lala@example.com",`
-    `"last_name": "Galina",`
-    `"first_name": "Atamankina"`
-`}`
+`{`  
+    `"username": "lala",`  
+    `"email": "lala@example.com",`  
+    `"last_name": "Galina",`  
+    `"first_name": "Atamankina"`  
+`}`  
 
 **Response:**
 
-`HTTP 200 OK`
-`Content-Type: application/json`
+`HTTP 200 OK`  
+`Content-Type: application/json`  
 
-`{`
-    `"id": 4,`
-    `"url": "http://127.0.0.1:8000/restapi/users/4/",`
-    `"username": "lala",`
-    `"email": "lala@example.com",`
-    `"last_name": "Galina",`
-    `"first_name": "Atamankina"`
-`}`
+`{`  
+    `"id": 4,`  
+    `"url": "http://127.0.0.1:8000/restapi/users/4/",`  
+    `"username": "lala",`  
+    `"email": "lala@example.com",`  
+    `"last_name": "Galina",`  
+    `"first_name": "Atamankina"`  
+`}`  
 
 ## Delete User
 
@@ -135,5 +135,5 @@ Deletes the user specified by user id.
 
 **Response:**
 
-`HTTP 204 No Content`
-`Content-Type: application/json`
+`HTTP 204 No Content`  
+`Content-Type: application/json`  
