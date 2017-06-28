@@ -60,9 +60,9 @@ Returns the basic details of the user specified by user id.
     `"first_name": ""`
 `}`
 
-### Show User Details
+### Update User Details
 
-Returns the basic details of the user specified by user id.
+Updates the basic details of the user specified by user id. The details provided in the request body are saved for the specified user.
 
 **Method:** PUT
 
