@@ -10,7 +10,7 @@ This section contains the description of methods to manipulate User objects.
 
 ### List Users
 
-Returns the list of Users created in the system. The list is ordered by creation date descending.
+Returns the list of Users created in the system and their basic details. The list is ordered by creation date descending.
 
 **Method:** GET
 
@@ -40,10 +40,22 @@ Returns the list of Users created in the system. The list is ordered by creation
 
 ### Show User Details
 
-Returns the list of Users created in the system. The list is ordered by creation date descending.
+Returns the basic details of the user specified by user id.
 
 **Method:** GET
 
-**URL:** http://127.0.0.1:8000/restapi/users/id (for example, http://127.0.0.1:8000/restapi/users/id)
+**URL:** http://127.0.0.1:8000/restapi/users/userid (for example, http://127.0.0.1:8000/restapi/users/1)
 
 **Response:**
+
+`HTTP 200 OK`
+`Content-Type: application/json`
+
+`{`
+    `"id": 4,`
+    `"url": "http://127.0.0.1:8000/restapi/users/4/",`
+    `"username": "lala",`
+    `"email": "lala@example.com",`
+    `"last_name": "",`
+    `"first_name": ""`
+`}`
