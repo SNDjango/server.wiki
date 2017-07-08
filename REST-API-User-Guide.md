@@ -1,7 +1,8 @@
 This page contains the description of the available REST API.
 
 **NOTE** REST API are only available to users with admin rights.  
-Execute `python manage.py createsuperuser` to create one.
+Execute `python manage.py createsuperuser` to create one. 
+Before sending any request, ensure to change the Authorization type from "no Auth" to "Basic Auth" and enter the login details of your superuser, press update request and then you can send your requests. 
 
 You can use Postman app or Chrome plugin for using the API.
 The collection of request examples: https://www.getpostman.com/collections/ba7fc2125bb0b6392afd 
