@@ -10,6 +10,11 @@ Simply run the docker container we provide:
 
 The site should now be accessible through `localhost:8800`
 
+You can mount volumes or a directory on the host for the media directory and database, in case you are using the sqlite database.
+`docker run -d --name=sndjango_core -v /host/directory:/opt/server/snd/media  -v /host/dbdir:/opt/server/snd/db -p 8800:80 sndjango/sndjangocore`
+
+
+
 ### Rebuilding the image
 Using the instructions above docker will download the image from [the docker hub](https://hub.docker.com/r/sndjango/sndjangocore/).  
 If you want to build the image locally you can use the Dockerfile provided in this repository in the docker directory.
