@@ -1,13 +1,21 @@
 This page contains the description of the available REST API.
 
-**NOTE** REST API are only available to users with admin rights.  
-Execute `python manage.py createsuperuser` to create one. 
-Before sending any request, ensure to change the Authorization type from "no Auth" to "Basic Auth" and enter the login details of your superuser, press update request and then you can send your requests. 
-
 You can use Postman app or Chrome plugin for using the API.
 The collection of request examples: https://www.getpostman.com/collections/ba7fc2125bb0b6392afd 
 
 ![postman](https://user-images.githubusercontent.com/28013464/27660132-556c764a-5c56-11e7-8f05-1316f43a84e7.png)
+
+# Authentication
+## Basic Authentication
+Before sending any request, ensure to change the Authorization type from "no Auth" to "Basic Auth" and enter the login details of your user, press update request and then you can send your requests. 
+Basic authentication allows also exploring the html API endpoints under http://127.0.0.1:8000/restapi/ .
+## Token Authentication
+To obtain an authentication token, send a POST request to http://127.0.0.1:8000/api-token/ with the body containing your username and password. 
+`{`
+	`"username": "galadmin",`
+    `"password": "galya0401"`
+`}`
+The response provides the authentication token, which should be specified in the further request headers: `{"Authorization" : "Token your_obtained_token"}`
 
 # API for Managing Users
 
@@ -270,3 +278,37 @@ Updates the basic details of the user specified by user id. The details provided
     `"contact_linkedin": null,`  
     `"user_photo": "http://127.0.0.1:8000/media/img/anon.png"`  
 `}`  
+
+
+# API for Managing Posts
+## List Posts
+Method: GET
+URL: http://127.0.0.1:8000/restapi/posts/
+## Create Post
+Method: POST
+URL: http://127.0.0.1:8000/restapi/posts/
+## Show Post Details
+Method: GET
+URL: http://127.0.0.1:8000/restapi/posts/postid/
+## Update Post
+Method: PUT
+URL: http://127.0.0.1:8000/restapi/posts/postid/
+## Delete Post
+Method: DELETE
+URL: http://127.0.0.1:8000/restapi/posts/postid/
+# API for Managing Hashtags
+## List Hashtags
+Method: GET
+URL: http://127.0.0.1:8000/restapi/hashtags/
+## Create Hashtag
+Method: POST
+URL: http://127.0.0.1:8000/restapi/hashtags/
+## Show Hashtag Details
+Method: GET
+URL: http://127.0.0.1:8000/restapi/hashtags/hashtagid/
+## Update Hashtag
+Method: PUT
+URL: http://127.0.0.1:8000/restapi/hashtags/hashtagid/
+## Delete Hashtag
+Method: DELETE
+URL: http://127.0.0.1:8000/restapi/hashtags/hashtagid/
